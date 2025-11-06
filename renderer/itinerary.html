@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Create Meal Plan</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <h1 id="title">Create Meal Plan</h1>
+  </header>
+
+  <main class="container form-container">
+    <label>Meal Name</label>
+    <input id="mealInput" readonly />
+
+    <label>Date</label>
+    <input id="dateInput" type="date" />
+
+    <label>Description</label>
+    <textarea id="planInput" rows="5" placeholder="Write meal plan / notes..."></textarea>
+
+    <div class="buttons">
+      <button id="saveBtn">Save</button>
+      <button id="manageBtn">Manage Plans</button>
+    </div>
+  </main>
+
+  <script src="itinerary.js"></script>
+</body>
+</html>

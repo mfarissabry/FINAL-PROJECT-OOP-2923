@@ -1,0 +1,14 @@
+{
+  "name": "sunnah-meal",
+  "version": "1.0.0",
+  "description": "Sunnah Meal Planner - 3 page Electron app",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "author": "You",
+  "license": "ISC",
+  "dependencies": {
+    "electron": "^38.4.0"
+  }
+}

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Update Meal Plan</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <h1 id="title">Update Meal Plan</h1>
+  </header>
+
+  <main class="container form-container">
+    <label>Meal Name</label>
+    <input id="mealInput" readonly />
+
+    <label>Date</label>
+    <input id="dateInput" type="date" />
+
+    <label>Description</label>
+    <textarea id="planInput" rows="5"></textarea>
+
+    <div class="buttons">
+      <button id="readBtn">Read</button>
+      <button id="updateBtn">Update</button>
+      <button id="deleteBtn" class="danger">Delete</button>
+    </div>
+
+    <div id="result" class="result"></div>
+  </main>
+
+  <script src="update.js"></script>
+</body>
+</html>

@@ -1,0 +1,135 @@
+:root{
+  --bg: #fffaf2;
+  --card: #fff;
+  --accent: #ff8d02;
+  --muted: #1a0d0d;
+  --danger: #e74c3c;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family: "Inter", "Poppins", system-ui, Arial, sans-serif;
+  background: linear-gradient(180deg, #145412 0%, #30d33b 100%);
+  color:#222;
+  -webkit-font-smoothing:antialiased;
+}
+
+.hero{
+  background: linear-gradient(90deg, rgba(164,99,46,0.12), rgba(255,180,70,0.06));
+  padding:28px 12px;
+  text-align:center;
+  border-bottom:1px solid rgba(0,0,0,0.03);
+}
+
+.hero h1{margin:0;color:var(--accent);font-size:28px}
+.hero .subtitle{color:var(--muted); margin-top:6px}
+
+.container{
+  max-width:1000px;
+  margin:26px auto;
+  padding:0 18px;
+}
+
+/* Search row */
+.search-row{
+  display:flex;
+  gap:12px;
+  justify-content:center;
+  margin-bottom:18px;
+}
+.search-row input{
+  flex:1;
+  max-width:640px;
+  padding:12px;
+  border-radius:10px;
+  border:1px solid #9ae2a3;
+  background:#fff;
+  font-size:15px;
+}
+.search-row button{
+  padding:12px 18px;
+  border-radius:10px;
+  border:none;
+  background:var(--accent);
+  color:#fff;
+  cursor:pointer;
+  font-weight:600;
+}
+
+/* cards */
+.cards-grid{
+  display:flex;
+  flex-wrap:wrap;
+  gap:18px;
+  justify-content:center;
+  padding:10px 0 40px;
+}
+.meal-card{
+  width:280px;
+  background:var(--card);
+  border-radius:12px;
+  box-shadow:0 6px 18px rgba(0,0,0,0.06);
+  overflow:hidden;
+  text-align:left;
+}
+.meal-card img{width:100%; height:170px; object-fit:cover}
+.meal-card h3{margin:12px 12px 6px; font-size:18px}
+.meal-card .meta{margin:0 12px 12px; color:var(--muted); font-size:13px}
+.meal-card .card-actions{
+  display:flex;
+  gap:8px;
+  padding:12px;
+  justify-content:flex-end;
+  border-top:1px solid #f3e9dc;
+}
+.meal-card button{
+  padding:8px 10px;
+  border-radius:8px;
+  border:none;
+  cursor:pointer;
+  font-weight:600;
+}
+.meal-card .selectBtn{ background:#ec2929; color:#3a2b18 }
+.meal-card .detailsBtn{ background:#efefef; color:#333 }
+
+/* forms */
+.form-container{
+  background:var(--card);
+  padding:18px;
+  border-radius:12px;
+  box-shadow:0 6px 18px rgba(0,0,0,0.04);
+}
+.form-container label{display:block; font-weight:600; margin-top:8px; color:#444}
+.form-container input, .form-container textarea{
+  width:100%;
+  padding:10px;
+  border-radius:8px;
+  border:1px solid #e6d9c6;
+  margin-top:6px;
+  font-size:15px;
+  background:#fff;
+}
+.buttons{margin-top:14px; display:flex; gap:10px; justify-content:flex-end}
+.buttons button{
+  padding:10px 14px;
+  border-radius:10px;
+  border:none;
+  background:var(--accent);
+  color:#fff;
+  cursor:pointer;
+  font-weight:700;
+}
+button.danger{ background:var(--danger) }
+.result{ margin-top:12px; text-align:center; color:var(--muted) }
+
+/* small helpers */
+.small-note{ color:var(--muted)}
+.error{ color:var(--danger); font-weight:600}
+
+/* responsive */
+@media (max-width:720px){
+  .meal-card{ width:92% }
+  .search-row{ flex-direction:column; gap:10px; padding:0 10px }
+  .buttons{ justify-content:center; flex-wrap:wrap }
+}
